@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hwagok-karaoke-insider.xyz/sitemap.xml
-Sitemap: https://hwagok-karaoke-insider.xyz/sitemap-pages.xml
 Sitemap: https://hwagok-karaoke-insider.xyz/sitemap-index.xml
+
+Sitemap: https://hwagok-karaoke-insider.xyz/sitemap-pages.xml
